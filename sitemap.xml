@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://enderdandul.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-painting-1-large.webp</image:loc></image:image>
@@ -14,5 +14,13 @@
     <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-painting-7-large.webp</image:loc></image:image>
     <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-painting-8-large.webp</image:loc></image:image>
     <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-painting-9-large.webp</image:loc></image:image>
+    <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-amsterdam-1-large.webp</image:loc></image:image>
+    <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-amsterdam-2-large.webp</image:loc></image:image>
+    <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-amsterdam-3-large.webp</image:loc></image:image>
+    <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-amsterdam-4-large.webp</image:loc></image:image>
+    <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-amsterdam-5-large.webp</image:loc></image:image>
+    <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-amsterdam-6-large.webp</image:loc></image:image>
+    <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-amsterdam-7-large.webp</image:loc></image:image>
+    <image:image><image:loc>https://enderdandul.com/images/web/ender-dandul-amsterdam-8-large.webp</image:loc></image:image>
   </url>
 </urlset>
